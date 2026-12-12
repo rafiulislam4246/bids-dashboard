@@ -76,8 +76,8 @@ function TrustBadge() {
           <span className="relative inline-flex rounded-full h-2 w-2 bg-indigo-500" />
         </span>
         <span className="text-sm font-medium">
-          <span className="text-indigo-400 font-bold">All-in-One</span>
-          <span className="text-zinc-400 ml-1.5">Wholesaling Platform</span>
+          <span className="text-indigo-400 font-bold">Demo</span>
+          <span className="text-zinc-400 ml-1.5">Sample data, not customer results</span>
         </span>
       </div>
     </motion.div>
